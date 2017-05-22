@@ -15,13 +15,13 @@ Create a Class e.g. named "clsLookup_Bench":
      With CurrentDb.OpenRecordset("SELECT TOP 1 Feld1 FROM tblTest WHERE ID=1")
        Debug.Assert .Fields("Feld1") = "Peter Gugro"
      End With
-   End Sub
+    End Sub
 
     Public Sub Bench_ADO_Recordset()
      With CurrentProject.Connection.Execute("SELECT TOP 1 Feld1 FROM tblTest WHERE ID=1")
        Debug.Assert .Fields("Feld1") = "Peter Gugro"
      End With
-   End Sub
+    End Sub
 
 
 This Add-In uses the following VBA techniques:
