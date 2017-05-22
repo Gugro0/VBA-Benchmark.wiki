@@ -1,5 +1,6 @@
 You are keen to know which implementation is faster:
  DLookup or opening a Recordset ??
+
 Just try it and compare the performance with this litte AddIn.
 
 Create a Class e.g. named "clsLookup_Bench":
@@ -23,7 +24,9 @@ Create a Class e.g. named "clsLookup_Bench":
      End With
     End Sub
 
+Then start the VBA Benchmark Add-In:
 
+# Information
 This Add-In uses the following VBA techniques:
 
 * Class Factory
